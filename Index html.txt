@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyler Baeza — Photography</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Helvetica, Arial, sans-serif;
+      background: #0e0e0e;
+      color: #eaeaea;
+    }
+
+    header {
+      padding: 48px 64px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 12px 0;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      max-width: 640px;
+      color: #aaa;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    nav {
+      padding: 0 64px 48px;
+    }
+
+    nav a {
+      margin-right: 24px;
+      text-decoration: none;
+      color: #eaeaea;
+      font-size: 0.85rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding-bottom: 64px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 0 64px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #222;
+    }
+
+    .text-section {
+      padding: 0 64px;
+      max-width: 720px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    footer {
+      padding: 48px 64px;
+      font-size: 0.8rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Skyler Baeza</h1>
+  <p class="subtitle">
+    Documentary and street photography examining public space, everyday survival,
+    and ordinary life under economic and social pressure.
+  </p>
+</header>
+
+<nav>
+  <a href="#documentary">Documentary</a>
+  <a href="#street">Street</a>
+  <a href="#projects">Projects</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="documentary" class="gallery">
+  <img src="images/documentary_01.jpg" alt="">
+  <img src="images/documentary_02.jpg" alt="">
+  <img src="images/documentary_03.jpg" alt="">
+</section>
+
+<section id="street" class="gallery">
+  <img src="images/street_01.jpg" alt="">
+  <img src="images/street_02.jpg" alt="">
+  <img src="images/street_03.jpg" alt="">
+</section>
+
+<section id="projects" class="gallery">
+  <img src="images/project_01.jpg" alt="">
+  <img src="images/project_02.jpg" alt="">
+</section>
+
+<section id="about" class="text-section">
+  <h2>About</h2>
+  <p>
+    Based between Winnipeg and Chile, Skyler Baeza is a documentary photographer
+    working primarily in public space. His work focuses on how labor, waiting,
+    economic pressure, and survival become ordinary parts of daily life.
+  </p>
+  <p>
+    Working professionally since 2017. Published and exhibited.
+  </p>
+</section>
+
+<section id="contact" class="text-section">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+  <p>Instagram: @baeza_productions</p>
+</section>
+
+<footer>
+  © Skyler Baeza — Baeza Productions
+</footer>
+
+</body>
+</html>
